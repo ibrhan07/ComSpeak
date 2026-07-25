@@ -1,0 +1,6 @@
+{
+  "name": "Anlık Sohbet ve Sesli Görüşme",
+  "description": "İki kişi arasında anlık mesajlaşma, dosya paylaşımı ve WebRTC tabanlı sesli görüşme uygulaması.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
